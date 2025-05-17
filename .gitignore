@@ -30,17 +30,17 @@ build/
 !**/src/test/**/build/
 
 ### VS Code ###
-.vscode/
 
 ### Logs ###
 *.log
 logs/
 
 ### Environment ###
-.env
 application-dev.properties
 application-prod.properties
 
 ### OS ###
 .DS_Store
 Thumbs.db 
+config.bat
+node_modules
